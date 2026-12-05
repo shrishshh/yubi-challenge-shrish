@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+artifacts/
+reports/*
+!reports/.gitkeep
+!reports/REPORT.md
+!reports/metrics.json
+.hypothesis/
+.pytest_cache/
