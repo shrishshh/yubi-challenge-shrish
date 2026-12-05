@@ -1,8 +1,8 @@
 **Submission Header:** Problem 4 – AI Voice Agent Safety & Invariant Verification
 **Candidate Name:** Shrish Singh Sourya
 **Institution & Roll Identifier:** Vellore Institute of Technology, Vellore | 23BCE0106
-**GitHub Repository Link:** <REPO_URL>
-**Target Commit Hash:** <COMMIT_SHA>
+**GitHub Repository Link:** https://github.com/shrishshh/yubi-challenge-shrish
+**Target Commit Hash:** 6e430658c5a7258d9133cf01dca8c86b66b3773c
 
 ## 1. Problem Definition
 Audit ~100k voice-agent collection calls/day against lending-conduct policy (RBI calling hours, verify-before-disclose, no threats, no credential requests, AI/recording disclosure, opt-out) and AI failures (prompt injection). Goal: **zero silent escapes**. Every call ends VIOLATION, REVIEW (human) or CLEAR; CLEAR must be earned.
